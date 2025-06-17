@@ -1,36 +1,39 @@
 # 👋 Hey there, I'm Dhaval Suthar!
 
-🎓 A passionate Computer Engineering student  
-🛡️ Aspiring Cyber Security Specialist | Ethical Hacking Enthusiast  
-🛠️ Currently building smart solutions with **Django**, **ML**, **GIS**, and **Web Security**
+🎓 Computer Engineering Student | 🛡️ Aspiring Cyber Security Specialist  
+🚀 Ethical Hacking | 🖥️ Full-Stack Development | 🧠 Machine Learning & GIS Integration
 
 ---
 
-🚀 About Me
-- 🔍 Exploring the world of **Cyber Security**, **Penetration Testing**, and **Ethical Hacking**
-- 💡 Participating in **Hackathons** and working on impactful projects like:
-  - 🧠 **ML-based Complaint Auto-Assignment System**
-  - 🌐 **Django-powered CCRS (Comprehensive Complaint Redressal System)**
-  - 📍 **Location-based Complaint Mapping using Leaflet.js and Google Maps**
-- 🧪 Experimenting with **Java**, **Python**, and **Linux**, and actively learning **Verilog HDL**, **OOP**, and more
-- 📱 Also building tools like **WhatsApp bots**, **Instagram Downloaders**, and **AI-based CCRS Systems**
+## 🚀 About Me
+I'm an enthusiastic tech explorer passionate about solving real-world problems through innovative code. I specialize in:
+
+- 🔐 **Cyber Security**: Learning ethical hacking, penetration testing, and security protocols
+- 🌍 **Web Development**: Building secure, scalable systems using Django, Bootstrap, and modern web tools
+- 🧠 **Machine Learning Integration**: Automating processes using ML models
+- 🗺️ **GIS & Maps**: Creating dynamic, location-aware solutions using Leaflet.js and Google Maps APIs
+
+### 👨‍💻 Projects & Highlights:
+- 🧠 **ML-Powered Complaint Auto-Assignment System**
+- 🏛️ **Comprehensive Complaint Redressal System (CCRS)** using Django + AI
+- 📍 **Interactive Complaint Mapping System** with live location tracking
+- 🤖 **WhatsApp Bot** for user interaction & complaint registration
+- 📷 **Instagram Reels & Post Downloader** with preview + privacy handling
 
 ---
 
-📚 Currently Learning
-- ✅ Advanced Django (Custom Auth, APIs, Google Login, Twilio Integration)
-- ✅ Cyber Security Fundamentals and Practical Hacking Labs
-- ✅ Real-world Penetration Testing Tools and Frameworks
-- ✅ Computer Organization, OOP, and Discrete Mathematics
+## 📚 Currently Learning
+- 🔧 **Advanced Django** (REST APIs, Google OAuth, Twilio Integration)
+- 🧪 **Cyber Security & Hacking Labs** (hands-on)
+- 🧠 **Penetration Testing Tools** (Burp Suite, Nmap, Wireshark)
+- 💾 **Computer Architecture**, **Verilog HDL**, **Discrete Math**, and **OOP**
 
 ---
 
-🌐 Connect with Me
-- 💬 Ask me about **Cyber Security**, **Django**, **Hackathon Projects**, or **Smart City Tech**
-- 📫 Reach me: [dhavalgajjar915@gmail.com](mailto:dhavalgajjar915@gmail.com)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/thedhaval) | [Twitter](https://twitter.com/dhaval915) | [GitHub](https://github.com/Dhaval915)
+## 🌐 Let’s Connect!
+- 📫 Email: [dhavalgajjar915@gmail.com](mailto:dhavalgajjar915@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/thedhaval) | 🐦 [Twitter](https://twitter.com/dhaval915) | 💻 [GitHub](https://github.com/Dhaval915)
 
 ---
 
-> ⚡ “Stay curious. Break things (ethically). Build better.”
-
+> ⚡ _“Stay curious. Break things (ethically). Build better.”_
