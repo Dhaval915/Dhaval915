@@ -1,4 +1,4 @@
-👋 Hey there, I'm Dhaval Gajjar!
+# 👋 Hey there, I'm Dhaval Gajjar!
 
 🎓 A passionate Computer Engineering student  
 🛡️ Aspiring Cyber Security Specialist | Ethical Hacking Enthusiast  
