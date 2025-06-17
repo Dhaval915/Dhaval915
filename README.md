@@ -6,7 +6,7 @@
 
 ---
 
-🚀 About Me
+# 🚀 About Me
 - 🔍 Exploring the world of **Cyber Security**, **Penetration Testing**, and **Ethical Hacking**
 - 💡 Participating in **Hackathons** and working on impactful projects like:
   - 🧠 **ML-based Complaint Auto-Assignment System**
@@ -17,7 +17,7 @@
 
 ---
 
-📚 Currently Learning
+# 📚 Currently Learning
 - ✅ Advanced Django (Custom Auth, APIs, Google Login, Twilio Integration)
 - ✅ Cyber Security Fundamentals and Practical Hacking Labs
 - ✅ Real-world Penetration Testing Tools and Frameworks
@@ -25,7 +25,7 @@
 
 ---
 
-🌐 Connect with Me
+# 🌐 Connect with Me
 - 💬 Ask me about **Cyber Security**, **Django**, **Hackathon Projects**, or **Smart City Tech**
 - 📫 Reach me: [dhavalgajjar915@gmail.com](mailto:dhavalgajjar915@gmail.com)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/dhaval915) | [Twitter](https://twitter.com/dhaval915) | [GitHub](https://github.com/Dhaval915)
