@@ -26,7 +26,7 @@ I'm an enthusiastic tech explorer passionate about solving real-world problems t
 - 🔧 **Advanced Django** (REST APIs, Google OAuth, Twilio Integration)
 - 🧪 **Cyber Security & Hacking Labs** (hands-on)
 - 🧠 **Penetration Testing Tools** (Burp Suite, Nmap, Wireshark)
-- 💾 **Computer Architecture**, **Verilog HDL**, **Discrete Math**, and **OOP**
+- 💾 **Computer Architecture**, **OOP**.....
 
 ---
 
