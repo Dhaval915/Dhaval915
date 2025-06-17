@@ -28,7 +28,7 @@
 # 🌐 Connect with Me
 - 💬 Ask me about **Cyber Security**, **Django**, **Hackathon Projects**, or **Smart City Tech**
 - 📫 Reach me: [dhavalgajjar915@gmail.com](mailto:dhavalgajjar915@gmail.com)
-- 🔗 [LinkedIn](www.linkedin.com/in/thedhaval) | [Twitter](https://twitter.com/dhaval915) | [GitHub](https://github.com/Dhaval915)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/thedhaval) | [Twitter](https://twitter.com/dhaval915) | [GitHub](https://github.com/Dhaval915)
 
 ---
 
