@@ -13,7 +13,7 @@
   - 🌐 **Django-powered CCRS (Comprehensive Complaint Redressal System)**
   - 📍 **Location-based Complaint Mapping using Leaflet.js and Google Maps**
 - 🧪 Experimenting with **Java**, **Python**, and **Linux**, and actively learning **Verilog HDL**, **OOP**, and more
-- 📱 Also building tools like **WhatsApp bots**, **Instagram Downloaders**, and **AI-based Student Feedback Systems**
+- 📱 Also building tools like **WhatsApp bots**, **Instagram Downloaders**, and **AI-based CCRS Systems**
 
 ---
 
