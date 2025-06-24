@@ -3,7 +3,7 @@
 🎓 Computer Engineering Student | 🛡️ Aspiring Cyber Security Specialist  
 🚀 Ethical Hacking | 🖥️ Full-Stack Development | 🧠 Machine Learning & GIS Integration
 
-![MyBadge](https://img.shields.io/badge/Dhaval-Awesome-blueviolet?style=for-the-badge&logo=python&logoColor=yellow)
+![MyBadge](https://img.shields.io/badge/Dhaval-Suthar-blueviolet?style=for-the-badge&logoColor=yellow)
 ---
 
 ## 🚀 About Me
