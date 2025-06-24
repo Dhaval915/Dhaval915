@@ -15,7 +15,7 @@ I'm an enthusiastic tech explorer passionate about solving real-world problems t
 
 ### 👨‍💻 Projects & Highlights:
 - 🧠 **ML-Powered Complaint Auto-Assignment System**
-- 🏛️ **Comprehensive Complaint Redressal System (CCRS)** using Django + AI![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+- 🏛️ **Comprehensive Complaint Redressal System (CCRS)** using Django + AI
 - 📍 **Interactive Complaint Mapping System** with live location tracking
 - 🤖 **WhatsApp Bot** for user interaction & complaint registration
 - 📷 **Instagram Reels & Post Downloader** with preview + privacy handling
