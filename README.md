@@ -2,7 +2,7 @@
 
 🎓 Computer Engineering Student | 🛡️ Aspiring Cyber Security Specialist  
 🚀 Ethical Hacking | 🖥️ Full-Stack Development | 🧠 Machine Learning & GIS Integration
-
+![MyBadge](https://img.shields.io/badge/My_Project-Awesome-blueviolet?style=for-the-badge&logo=python&logoColor=yellow)
 ---
 
 ## 🚀 About Me
