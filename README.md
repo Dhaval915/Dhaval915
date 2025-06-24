@@ -4,7 +4,6 @@
 🚀 Ethical Hacking | 🖥️ Full-Stack Development | 🧠 Machine Learning & GIS Integration
 
 ![MyBadge](https://img.shields.io/badge/Dhaval-Suthar-blueviolet?style=for-the-badge&logoColor=yellow)
-![Dhaval Suthar](https://img.shields.io/badge/Dhaval_Suthar-Forever-blue?style=for-the-badge&logo=star&logoColor=white)
 ---
 
 ## 🚀 About Me
