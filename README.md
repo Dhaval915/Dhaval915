@@ -33,8 +33,7 @@ I'm an enthusiastic tech explorer passionate about solving real-world problems t
 ---
 
 ## 🌐 Let’s Connect!
-- 📫 Email: [dhavalgajjar915@gmail.com](mailto:dhavalgajjar915@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/thedhaval) | 🐦 [Twitter](https://twitter.com/dhaval915) | 💻 [GitHub](https://github.com/Dhaval915)
+- 💼 [LinkedIn](https://www.linkedin.com/in/thedhaval) | 💻 [Portfolio](https://web-delta-mauve.vercel.app/)
 
 ---
 
