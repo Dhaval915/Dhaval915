@@ -21,12 +21,13 @@ I'm an enthusiastic tech explorer passionate about solving real-world problems t
 - 📍 **Interactive Complaint Mapping System** with live location tracking
 - 🤖 **WhatsApp Bot** for user interaction & complaint registration
 - 📷 **Instagram Reels & Post Downloader** with preview + privacy handling
+- 🔐 HashTool – Python CLI for generating, identifying, and validating cryptographic hashes.
 
 ---
 
 ## 📚 Currently Learning
 - 🔧 **Advanced Django** (REST APIs, Google OAuth, Twilio Integration)
-- 🧪 **Cyber Security & Hacking Labs** (hands-on)
+- 🧪 **Cybersecurity & Hands-on Labs** (hands-on)
 - 🧠 **Penetration Testing Tools** (Burp Suite, Nmap, Wireshark)
 - 💾 **Computer Architecture**, **OOP**.....
 
