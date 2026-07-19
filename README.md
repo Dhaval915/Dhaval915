@@ -10,7 +10,7 @@
 ## 🚀 About Me
 I'm an enthusiastic tech explorer passionate about solving real-world problems through innovative code. I specialize in:
 
-- 🔐 **Cyber Security**: Learning ethical hacking, penetration testing, and security protocols
+- 🔐 **Cybersecurity**: Learning ethical hacking, penetration testing, and security protocols
 - 🌍 **Web Development**: Building secure, scalable systems using Django, Bootstrap, and modern web tools
 - 🧠 **Machine Learning Integration**: Automating processes using ML models
 - 🗺️ **GIS & Maps**: Creating dynamic, location-aware solutions using Leaflet.js and Google Maps APIs
