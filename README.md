@@ -216,7 +216,6 @@ Completed structured Python training covering data types, control structures, fu
 **TryHackMe**
 
 - 📅 Issued: **August 2026**
-- ⏳ Expires: **August 2029**
 - 🆔 Credential ID: `THM-YCFJS854DF`
 - 🛡️ Skill: **Cybersecurity**
 
