@@ -15,7 +15,6 @@
   <a href="mailto:dhavals9429@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Dhaval915"><img src="https://img.shields.io/github/followers/Dhaval915?label=Follow&style=for-the-badge&color=1F2937&logo=github" alt="GitHub Followers" /></a>
 </p>
----
 
 ### `~$ whoami`
 
