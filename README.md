@@ -1,325 +1,179 @@
-# 👋 Hey, I'm Dhaval Suthar
-
+<!-- Header Banner -->
 <p align="center">
-  <strong>🛡️ Cybersecurity & Ethical Hacking</strong> •
-  <strong>🐍 Python & Django</strong> •
-  <strong>🎓 Computer Engineering</strong>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f292e,100:0d1117&height=180&section=header&text=Dhaval%20Suthar&fontSize=44&fontColor=00FF9D&fontAlignY=38&desc=Cybersecurity%20%E2%80%A2%20Ethical%20Hacking%20%E2%80%A2%20Python%20%E2%80%A2%20Django&descSize=16&descAlignY=62&descColor=E2E8F0&animation=fadeIn" width="100%" alt="Dhaval Suthar Banner" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/dhaval915">
-    <img src="https://img.shields.io/badge/GitHub-dhaval915-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/thedhaval/">
-    <img src="https://img.shields.io/badge/LinkedIn-Dhaval%20Suthar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://web-delta-mauve.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Whoami-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Breaking+systems+ethically+to+build+them+stronger.;Python+Security+Tooling+%7C+Django+Backend+%7C+Web+AppSec;Computer+Engineering+%40+GPERI+%7C+Open+to+Security+Internships" alt="Typing SVG" />
   </a>
 </p>
 
----
-
-## 🧑‍💻 About Me
-
-I'm a **Computer Engineering student** focused on **Cybersecurity, Ethical Hacking, Web Security, and Python-based security tooling**.
-
-I enjoy understanding how systems work, how vulnerabilities arise, and how they can be identified and defended against. Alongside cybersecurity, I build backend and web applications with **Python and Django**, giving me a developer's perspective on application security.
-
-### 🔐 What I'm Building Skills In
-
-- 🛡️ Cybersecurity fundamentals & ethical hacking
-- 🌐 Web security & vulnerability assessment
-- 💉 SQL Injection & basic vulnerability testing
-- 🔎 OSINT and security reconnaissance
-- 🧪 Digital forensics fundamentals
-- 🐍 Python scripting & cybersecurity tooling
-- 🧩 Django backend development
-- 🗄️ SQL & database handling
-- 🚨 SOC concepts and security operations
-- 🧰 Hands-on cybersecurity labs and practical learning
-
-> **I learn by building, testing, breaking things ethically, and understanding how to secure them.**
-
----
-
-## 🛡️ Cybersecurity Focus
-
-| Area | Focus |
-|---|---|
-| 🔐 Ethical Hacking | Security fundamentals, reconnaissance & vulnerability testing |
-| 🌐 Web Security | SQL Injection, application security & basic vulnerability assessment |
-| 🔎 OSINT | Information gathering and reconnaissance concepts |
-| 🧪 Digital Forensics | Browser/system artifact collection and introductory analysis |
-| 🐍 Security Automation | Python scripting and security-focused tools |
-| 🚨 SOC | Security monitoring, incident analysis and detection concepts |
-| 🔑 Cryptography | Hashing concepts, hash generation and identification |
-| 🖥️ Networking | Computer networking fundamentals and security concepts |
-
----
-
-## 🧰 Tech Stack
-
-### 💻 Languages & Web Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,bash,js,html,css,sql" alt="Languages and Web Technologies">
+<p align="center">
+  <a href="https://www.linkedin.com/in/thedhaval/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://web-delta-mauve.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00FF9D" alt="Portfolio" /></a>
+  <a href="mailto:dhavals9429@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Dhaval915"><img src="https://img.shields.io/github/followers/Dhaval915?label=Follow&style=for-the-badge&color=1F2937&logo=github" alt="GitHub Followers" /></a>
 </p>
-
-### 🌐 Web & Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,bootstrap" alt="Web and Backend">
-</p>
-
-### 🛡️ Cybersecurity & Systems
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,kali" alt="Cybersecurity and Systems">
-</p>
-
-**Security Tools & Concepts:**
-
-`Nmap` • `Metasploit` • `Wireshark` • `SQL Injection` • `Web Security` • `OSINT` • `Digital Forensics` • `OWASP`
-
-### 🗄️ Databases & Deployment
-
-<p>
-  <img src="https://skillicons.dev/icons?i=sqlite,supabase,vercel" alt="Databases and Deployment">
-</p>
-
-### 🔧 Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" alt="Development Tools">
-</p>
-
 ---
 
-## 🚀 Featured Projects
-
-### 🏛️ Comprehensive Complaint Redressal System — CCRS
-
-A **Comprehensive Complaint Redressal System (CCRS)** designed for government use to streamline public grievance management and improve transparency in service delivery.
-
-The platform enables citizens to register complaints, track progress in real time, and provide feedback, while government departments and administrators manage resolution through structured and accountable workflows.
-
-### 🔑 Key Highlights
-
-- 🤖 **ML-powered auto-department assignment** for faster complaint redressal
-- 🚨 **Auto-escalation mechanism** for unresolved complaints using ML-based decision logic
-- 📱 **Twilio integration** for SMS and WhatsApp notifications to citizens and officials
-- 📊 **Role-based dashboards & analytics** for citizens, departments, and administrators
-- 📍 **GIS mapping & location tracking** for area-wise complaint visualization
-- ⭐ **Feedback and star rating system** to evaluate resolution quality
-
-**Focus:** Python • Django • Machine Learning • SQL • GIS • Twilio • Backend Development • Database Integration
-
----
-
-### 📿 Naam Jap Counter — Web Application
-
-**November 2025 – Present**
-
-🔗 **Live Project:** [naamjapcounter.live](https://www.naamjapcounter.live/)
-
-Naam Jap Counter is a web-based digital mala designed to help users practice **Naam Jap (mantra chanting)** with focus and consistency. It replaces the traditional physical mala with a simple, distraction-free digital counter accessible on any device.
-
-### ✨ Key Features
-
-- 🔢 **Digital mantra counter** — tap/click or use the spacebar
-- 📿 **Automatic mala tracking** — 108 counts per mala
-- 🎯 **Daily goal & Sankalp** — set personal chanting intentions
-- 📊 **Progress tracking** — daily, lifetime and session-based statistics
-- 🔊 **Sound feedback** for counting interactions
-- 🌓 **Light/Dark mode**
-- ☁️ **Optional login & cloud sync** across devices
-- 📱 **PWA support** — installable like a mobile application
-
-**Focus:** Supabase • HTML5 • CSS • JavaScript • PWA • Web Application Development
-
----
-
-### 🔐 HashTool
-
-A Python CLI security utility for **generating, identifying and validating cryptographic hashes**.
-
-The tool supports common hashing algorithms and hash-type identification as part of practical cybersecurity and Python scripting work.
-
-**Focus:** Python • Cryptography • CLI • Security Tooling
-
----
-
-### 🛡️ Digital Forensic Tool
-
-A Python-based introductory forensic utility developed during cybersecurity training to collect **browser and system artifacts** for analysis.
-
-**Focus:** Digital Forensics • Python • System Artifacts • Security Analysis
-
----
-
-### 📥 Media Downloader
-
-A web-based media processing and downloading application with backend processing and file-handling functionality.
-
-**Focus:** Backend Development • Web Development • FFmpeg • File Handling
-
----
-
-## 💼 Experience
-
-### 🛡️ Cyber Security Intern — InfoLabz
-
-**July 2026**
-
-- Networking fundamentals
-- OSINT
-- Vulnerability assessment
-- Web security
-- Digital forensics
-- Python-based cybersecurity tooling
-- Developed a Hash Generator & Identifier
-- Built a Digital Forensic Tool for browser/system artifact collection
-
-### 👨‍💻 Campus Mantri '26 — GeeksforGeeks
-
-**January 2026 – April 2026**
-
-Official campus representative supporting technical learning initiatives, student engagement and campus-level technology activities.
-
-### 🤖 Google Student Ambassador 2025
-
-**September 2025 – February 2026**
-
-Engaged with student communities around practical applications of Google Gemini AI and conducted hands-on sessions around responsible AI use.
-
-### 🌐 Django Developer — CreArt® Solutions Pvt. Ltd.
-
-**May 2023**
-
-Worked with Django applications involving CRUD operations, authentication, email functionality, Django models and database integration. Also worked on the CCRS project.
-
-### 🐍 Python Training — Virtual Height IT Services Pvt. Ltd.
-
-**September 2022**
-
-Completed structured Python training covering data types, control structures, functions, file handling, scripting and problem-solving.
-
----
-
-## 🏆 Certifications & Credentials
-
-### 🧑‍💻 TryHackMe
-
-#### 🎄 Hacker Holidays Completion Certificate
-
-**TryHackMe**
-
-- 📅 Issued: **August 2026**
-- 🆔 Credential ID: `THM-YCFJS854DF`
-- 🛡️ Skill: **Cybersecurity**
-
-#### 🔐 Pre Security Certificate
-
-**TryHackMe**
-
-- 📅 Issued: **February 2026**
-- 🆔 Credential ID: `THM-3R9JAJ5S99`
-- 🛡️ Skills: **Cybersecurity, Networking + additional skills**
-
-### 🔒 Cybersecurity Credentials
-
-- 🟢 **Deloitte Australia — Cyber Job Simulation**
-- 🟢 **Tata Group — Cybersecurity Analyst Job Simulation**
-- 🟢 **API Security Fundamentals '25**
-- 🟢 **AIG — Shields Up: Cybersecurity Job Simulation**
-- 🟢 **Mastercard — Cybersecurity**
-- 🟢 **Certified Red Team Operations Management (CRTOM)**
-
-### 🏅 Leadership & Community
-
-- 🎖️ **Google Student Ambassador 2025**
-- 🎓 **GeeksforGeeks Campus Mantri '26**
-
----
-
-## 🎓 Education
-
-### Gujarat Power Engineering & Research Institute
-
-**Bachelor of Engineering — Computer Engineering**  
-**July 2024 – July 2027**
-
-### Gujarat Technological University
-
-**Diploma — Computer Engineering**  
-**July 2021 – July 2024**
-
----
-
-## 📚 Currently Learning
-
-```text
-Cybersecurity
-├── Ethical Hacking
-├── Web Security
-├── Vulnerability Assessment
-├── SQL Injection
-├── Red Team Fundamentals
-├── Digital Forensics
-└── SOC Concepts
-
-Development
-├── Python
-├── Django
-├── REST APIs
-├── SQL
-└── Backend Security
-
-Systems & Networking
-├── Linux
-├── Kali Linux
-├── Computer Networking
-└── Security Fundamentals
+### `~$ whoami`
+
+```yaml
+name:       Dhaval Suthar
+role:       Cybersecurity & Web Developer (Python / Django)
+education:  B.E. Computer Engineering (2024–2027) • Diploma in CE (2021–2024)
+focus:      [Web AppSec, Ethical Hacking, OSINT, Digital Forensics, SOC, Security Tooling]
+philosophy: "Stay curious. Break things ethically. Build better. Secure better."
+seeking:    Cybersecurity, AppSec, SOC, & Python Security Engineering Internships
 ```
 
----
-
-## 🎯 Career Direction
-
-I'm working toward opportunities in:
-
-- 🛡️ Cybersecurity
-- 🔐 Ethical Hacking
-- 🌐 Web/Application Security
-- 🧪 Vulnerability Assessment
-- 🚨 SOC / Security Operations
-- 🐍 Python-based Security Engineering
-
-I'm particularly interested in **internships and hands-on opportunities** where I can apply cybersecurity fundamentals, learn from real-world environments and contribute to security-focused projects.
+I bridge **offensive security thinking** with **backend engineering**. Building web applications in Python and Django gives me a developer's understanding of how vulnerabilities—like SQL Injection, broken access control, and misconfigurations—emerge in real codebases and how to remediate them at the root.
 
 ---
 
-## 🌐 Connect With Me
+### 🛡️ Security Domains & Technical Arsenal
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔐 Security & Operations</h4>
+      <ul>
+        <li><b>Offensive & AppSec:</b> Web Security, OWASP Top 10, SQL Injection, Vulnerability Assessment</li>
+        <li><b>Recon & Forensics:</b> OSINT, Browser & System Artifact Analysis</li>
+        <li><b>Blue Team & NetSec:</b> SOC Concepts, Incident Analysis, Networking Fundamentals</li>
+        <li><b>Crypto & Tooling:</b> Hashing Algorithms, Python CLI Security Automation</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Nmap-0D1117?style=flat-square&logo=kalilinux&logoColor=38BDF8" alt="Nmap" />
+        <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+        <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
+        <img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
+        <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💻 Engineering & Stack</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,bash,js,html,css,django,bootstrap" alt="Languages and Frameworks" />
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=linux,kali,sqlite,supabase,vercel,vscode,git,github" alt="Systems, Databases and Tools" />
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+        <img src="https://img.shields.io/badge/REST_APIs-0D1117?style=flat-square&logo=fastapi&logoColor=00FF9D" alt="REST APIs" />
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+        <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🚀 Featured Projects
+
+#### 1. 🔐 [HashTool](https://github.com/Dhaval915/HashTool) — Cryptographic Hash CLI
+> Python CLI tool for generating cryptographic hashes, identifying possible hash types, and validating plaintext against hashes.
+
+🔗 **Repo:** [github.com/Dhaval915/HashTool](https://github.com/Dhaval915/HashTool) &nbsp;|&nbsp; `Python` `Cryptography` `CLI` `Security Tooling`
+
+---
+
+#### 2. 🏛️ Comprehensive Complaint Redressal System (CCRS)
+> Government-grade public grievance platform streamlining citizen complaints with ML-driven routing, auto-escalation, and GIS tracking.
+
+`Python` `Django` `Machine Learning` `SQL` `GIS` `Twilio`
+
+<details>
+<summary><b>View Architecture & Key Capabilities</b></summary>
+
+- **ML-Powered Auto-Routing:** Automatically assigns incoming grievances to the appropriate department.
+- **Smart Auto-Escalation:** Escalates unresolved tickets based on ML decision logic and SLA thresholds.
+- **Omnichannel Alerts:** Integrated **Twilio** for real-time SMS and WhatsApp status updates.
+- **GIS & Analytics:** Area-wise complaint mapping, role-based dashboards (Citizen / Department / Admin), and resolution rating workflows.
+
+</details>
+
+---
+
+#### 3. 📿 [Naam Jap Counter](https://naam-jap-counter-iota.vercel.app/) — Online Digital Mala Counter
+> Distraction-free digital mala for mantra chanting with cloud sync, goal tracking, and offline PWA support.
+
+🔗 **Live:** [naam-jap-counter-iota.vercel.app](https://naam-jap-counter-iota.vercel.app/) &nbsp;|&nbsp; `Supabase` `JavaScript` `HTML5` `CSS3` `PWA`
+
+<details>
+<summary><b>View Key Features</b></summary>
+
+- **Ergonomic Counting:** Tap/click or spacebar support with automatic 108-count mala tracking and optional audio feedback.
+- **Goal & Analytics:** Daily Sankalp targets, session/daily/lifetime statistics, and Light/Dark themes.
+- **Cloud & Mobile Ready:** Optional authentication with Supabase cloud sync and installable PWA experience.
+
+</details>
+
+---
+
+#### 4. 🛡️ Additional Security & Engineering Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **Digital Forensic Tool** | Introductory forensic collector for extracting browser and system artifacts for analysis. | `Python` `Digital Forensics` `OS Artifacts` |
+| **Media Downloader** | Web-based media processing and download utility with backend file handling. | `Python` `Web Backend` `FFmpeg` |
+
+---
+
+### 💼 Experience & Leadership
+
+| Role | Organization | Period | Highlights |
+|---|---|---|---|
+| 🛡️ **Cyber Security Intern** | InfoLabz | Jul 2026 | OSINT, vulnerability assessment, web security, digital forensics; built **HashTool** & **Digital Forensic Tool** in Python. |
+| 👨‍💻 **Campus Mantri '26** | GeeksforGeeks | Jan 2026 – Apr 2026 | Spearheaded technical learning initiatives and campus developer engagement. |
+| 🤖 **Google Student Ambassador** | Google | Sep 2025 – Feb 2026 | Led hands-on student workshops on practical and responsible applications of Google Gemini AI. |
+| 🌐 **Django Developer** | CreArt® Solutions Pvt. Ltd. | May 2023 | Built Django CRUD workflows, authentication, email pipelines, ORM models, and contributed to **CCRS**. |
+| 🐍 **Python Trainee** | Virtual Height IT Services | Sep 2022 | Completed intensive Python fundamentals: data structures, file I/O, scripting, and problem-solving. |
+
+---
+
+### 🏆 Certifications & TryHackMe
+
+<!-- Live TryHackMe Badge rendered via .github/workflows/tryhackme-badge.yml -->
+<!-- Uncomment after running .github/workflows/tryhackme-badge.yml once:
+<p align="center">
+  <img src="./assets/tryhackme-badge.png" alt="TryHackMe Live Badge" />
+</p>
+-->
+
+<details open>
+<summary><b>Verified Security Credentials</b></summary>
+
+| Credential | Issuer | Date / ID |
+|---|---|---|
+| **Hacker Holidays Completion** | TryHackMe | Aug 2026 • `THM-YCFJS854DF` |
+| **Pre Security Certificate** | TryHackMe | Feb 2026 • `THM-3R9JAJ5S99` |
+| **Certified Red Team Operations Management (CRTOM)** | — | Red Team Operations |
+| **API Security Fundamentals '25** | — | API Security |
+| **Cyber Job Simulation** | Deloitte Australia | Enterprise Cyber Simulation |
+| **Cybersecurity Analyst Job Simulation** | Tata Group | IAM & Security Operations |
+| **Shields Up: Cybersecurity Job Simulation** | AIG | Threat & Vulnerability Analysis |
+| **Cybersecurity Virtual Experience** | Mastercard | Phishing & Security Awareness |
+
+</details>
+
+---
+
+### 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/thedhaval/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://web-delta-mauve.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="mailto:dhavals9429@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=Dhaval915&theme=tokyonight&hide_border=true&background=0D1117&stroke=00FF9D&ring=00FF9D&fire=38BDF8&currStreakLabel=00FF9D" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dhaval915&label=Profile%20Views&color=00FF9D&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
 <p align="center">
-  <i>"Stay curious. Break things ethically. Build better. Secure better."</i>
-</p>
-
-<p align="center">
-  <sub>© Dhaval Suthar • Cybersecurity & Python/Django</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f292e,100:0d1117&height=100&section=footer" width="100%" alt="Footer" />
 </p>
